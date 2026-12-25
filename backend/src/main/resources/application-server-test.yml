@@ -1,0 +1,15 @@
+# 测试服务器专用；数据库和演示开关必须由部署配置显式提供。
+server:
+  address: 127.0.0.1
+  port: 8081
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  h2:
+    console:
+      enabled: false
+  sql:
+    init:
+      mode: never
